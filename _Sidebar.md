@@ -1,16 +1,6 @@
 # Sidebar
 
-<details>
 <summary><strong> <a href="https://github.com/nus-cs2030/2021-s2/wiki/">Home</a></strong> </summary>
-
-</details>
-
-<details>
-<summary><strong>Peer Learning</strong> </summary>
-
-<a href="https://github.com/nus-cs2030/2021-s2/wiki/Wiki-Contributions"> Wiki Contributions </a> <br />
-
-</details>
 
 <details>
 <summary><strong>Guides</strong> </summary>
