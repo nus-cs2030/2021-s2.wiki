@@ -77,6 +77,10 @@ What it does:
 - `sudo` performs `apt update` with a super-user's level permission. This command may ask you to enter your password.
   (Note: super-user means administrator in Unix).
 
+## Accessing your files 
+
+In your current directory, do run the command `explorer.exe .` to open your current directory using windows explorer!
+
 ## JShell Related Issues 
 
 In the event that you are unable to edit sets of code in `Jshell`, you will need to setup its editor to vim. 
