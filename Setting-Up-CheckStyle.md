@@ -78,7 +78,7 @@ If you are on macOS Catalina and above, choose the path with the **prefix** A, i
 A1. Edit the .zshrc file in vim
 vim ~/.zshrc
 
-B1. Edit .bash_profile file in vim
+B1. Edit the .bash_profile file in vim
 vim ~/.bash_profile
 
 ***
