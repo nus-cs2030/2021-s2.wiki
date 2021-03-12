@@ -70,18 +70,33 @@ source ~/.bashrc
 Place the alias at the bottom of your `.bash_profile` file or wherever you prefer.
 
 ```
-1. Edit .bash_profile file in vim
+Starting from macOS Catalina, the default shell for macOS has changed from bash to zsh.
+If you are on macOS Catalina and above, choose the path with the **prefix** A, i.e. "A1.". If you are on macOS Mojave and below, choose the path with the prefix B.
+
+***
+
+A1. Edit the .zshrc file in vim
+vim ~/.zshrc
+
+B1. Edit .bash_profile file in vim
 vim ~/.bash_profile
 
-2a. To make checkstyle alias on all java files in the folder
+***
+
+A/B2a. To make checkstyle alias on all java files in the folder
 Add alias to anywhere in the file and save it (w!)
 alias checkstyle="java -jar [PATH_TO_FOLDER]/checkstyle-8.2-all.jar -c /[PATH_TO_FOLDER]/cs2030_checks.xml *.java"
 
-ALTERNATIVE 2b. To make checkstyle alias on specific java file only
+ALTERNATIVE A/B2b. To make checkstyle alias on specific java file only
 Add alias to anywhere in the file and save it (w!)
 alias checkstyle="java -jar [PATH_TO_FOLDER]/checkstyle-8.2-all.jar -c /[PATH_TO_FOLDER]/cs2030_checks.xml"
 
-3. Read and execute the file
+***
+
+A3. Read and execute the file
+source ~/.zshrc
+
+B3. Read and execute the file
 source ~/.bash_profile
 ```
 
