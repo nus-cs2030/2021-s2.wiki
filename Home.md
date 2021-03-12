@@ -54,3 +54,32 @@ You can set up Vim on in your Ubuntu environment. Else, you can install it local
 To be able to access your lab nodes from home, you can follow this guide [here](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Sunfire) to be able to set up as such. 
 
 Thank you and have a nice day!
+
+## ArrayList
+
+| Method name | Description |
+| ------------- | ------------- |
+| add​(int index, E element)  | Inserts the specified element at the specified position in this list.  |
+| add​(E e)  | Appends the specified element to the end of this list.  |
+| clear()  | Removes all of the elements from this list.  |
+| contains​(Object o)  | Returns true if this list contains the specified element.  |
+| get​(int index)  | Returns the element at the specified position in this list.  |
+| indexOf​(Object o)  | Returns the index of the first occurrence of the specified element in this list, or -1 if this list does not contain the element.  |
+| isEmpty()  | Returns true if this list contains no elements.  |
+| remove​(int index)  | Removes the element at the specified position in this list.  |
+| size()  | Returns the number of elements in this list.  |
+
+## HashMap
+
+| Method name | Description |
+| ------------- | ------------- |
+| put(YourClass key, YourClass value)  | Adds key to the HashMap with the value value. |
+| clear()  | Clears the HashMap.  |
+| containsKey(Object o)  | Checks if key o is in the HashMap, based off the object’s equals() method  |
+| containsValue(Object o)  | Checks if value o is in the HashMap, based off the object’s equals() method  |
+| isEmpty()  | Checks if the HashMap is empty  |
+| remove(Object o)  | Removes the entry with key o if it is in the HashMap, based off the object’s equals() method  |
+| size()  | Returns the number of elements in the HashMap  |
+| entrySet()  | Returns a set of all entries in the HashMap  |
+| keySet()  | Returns a set of all keys in the HashMap  |
+| values()  | Returns a collection of all values in the HashMap  |
