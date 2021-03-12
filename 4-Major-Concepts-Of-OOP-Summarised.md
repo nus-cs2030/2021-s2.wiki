@@ -9,7 +9,6 @@ _**Abstraction**_ aims to hide complexity from the users and show them only the 
 _**Encapsulation**_ allows us to protect the data stored in a class from system-wide access. It binds data and its related methods together within a class.
 - Restricts direct access to data members (fields) of a class.
 - Fields are set to private
-- Each field has a getter and setter method
 - Getter methods return the field
 - Setter methods let us change the value of the field
 
