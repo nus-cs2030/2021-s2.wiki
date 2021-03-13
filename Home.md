@@ -83,3 +83,13 @@ Thank you and have a nice day!
 | entrySet()  | Returns a set of all entries in the HashMap  |
 | keySet()  | Returns a set of all keys in the HashMap  |
 | values()  | Returns a collection of all values in the HashMap  |
+
+## Predicate
+
+| Method name | Description |
+| ------------- | ------------- |
+| test(T t)  | Evaluates this predicate on the given argument. Returns true if the input argument matches the predicate, otherwise false|
+| and(Predicate<? super T> other)  | Returns a composed predicate that represents a short-circuiting logical AND of this predicate and another.|
+| negate()  | Returns a predicate that represents the logical negation of this predicate.  |
+| or(Predicate<? super T> other)  | Returns a composed predicate that represents a short-circuiting logical OR of this predicate and another.|
+| isEqual(Object targetRef)  | Returns a predicate that tests if two arguments are equal according to Objects.equals(Object, Object).  |
