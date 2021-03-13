@@ -93,3 +93,12 @@ Thank you and have a nice day!
 | negate()  | Returns a predicate that represents the logical negation of this predicate.  |
 | or(Predicate<? super T> other)  | Returns a composed predicate that represents a short-circuiting logical OR of this predicate and another.|
 | isEqual(Object targetRef)  | Returns a predicate that tests if two arguments are equal according to Objects.equals(Object, Object).  |
+
+## Function
+
+| Method name | Description |
+| ------------- | ------------- |
+| apply(T t)  | Applies this function to the given argument.|
+| compose(Function<? super V,? extends T> before)  | Returns a composed function that first applies the before function to its input, and then applies this function to the result. |
+| andThen(Function<? super R,? extends V> after)  | Returns a composed function that first applies this function to its input, and then applies the after function to the result.  |
+| identity()  | Returns a function that always returns its input argument.|
