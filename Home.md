@@ -102,3 +102,10 @@ Thank you and have a nice day!
 | compose(Function<? super V,? extends T> before)  | Returns a composed function that first applies the before function to its input, and then applies this function to the result. |
 | andThen(Function<? super R,? extends V> after)  | Returns a composed function that first applies this function to its input, and then applies the after function to the result.  |
 | identity()  | Returns a function that always returns its input argument.|
+
+## Consumer
+
+| Method name | Description |
+| ------------- | ------------- |
+| accept(T t)  | Performs this operation on the given argument.|
+| andThen(Consumer<? super T> after)  | Returns a composed Consumer that performs, in sequence, this operation followed by the after operation. |
