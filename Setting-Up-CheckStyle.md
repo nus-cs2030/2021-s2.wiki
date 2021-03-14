@@ -27,7 +27,7 @@ java -jar ./checkstyle-8.2-all.jar -c ./cs2030_checks.xml [YOUR_JAVA_FILES]
 For example: 
 
 ```
-java -jar ./checkstyle-8.35-all.jar -c ./cs2030_checks.xml Point.java Circle.java Square.java 
+java -jar ./checkstyle-8.2-all.jar -c ./cs2030_checks.xml Point.java Circle.java Square.java 
 ```
 
 # Shortcut to run Checkstyle (Windows and Mac)
