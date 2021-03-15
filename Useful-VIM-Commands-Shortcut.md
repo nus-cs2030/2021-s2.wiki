@@ -1,0 +1,73 @@
+## Tabs and Windows
+### Open multiple files in different tabs:
+* **vim -p** file1.java file2.java ...
+* **vim -p** *.java (Opens all java files in tabs)
+* Use **gt/gT** in vim to move to next/previous tab
+* **:tabnew** newfile.java (Open new tab of existing or new file)
+
+### Open multiple files in different windows:
+* **:split** file.java (Horizontal window split)
+* **:vsplit** file.java (Vertical window split)
+* **Ctrl-W + arrow keys** to change windows
+
+## In Normal/Command Mode (Esc)
+* **:w** - write/save file
+* **:q** - quit/exit file
+* **:wqa** - write/save all files and quit/exit all files
+
+## Movement/Navigation of cursor in normal mode
+### Basic movement
+Can use a number before these movements to repeat the movement that many times (eg. **10w** - move to start of next word 10 times)
+* **Arrow keys/ HJKL** - move cursor character by character
+* **w** - move to start of next word
+* **e** - move to end of current word/next word
+* **b** - move to beginning of current word/previous word
+* **f[character]** or **F[character]** - move to next/previous [character]
+* **/[regex or text]** search for text (**n** - next occurrence| **N** - previous occurrence)
+
+### Other navigation methods
+* **0** - move to start of line
+* **$** - move to end of line
+* **gg** - move to start of file
+* **G** - move to end of file (**gg=G** - fix indentation of whole file)
+* **:line#** - move to line number
+
+## Editing file in normal mode
+Any form of deleting also copies the deleted text so be careful when you have a large amount of text copied
+* **d[movement command]** - delete by movement (eg. **dd** - delete line | **d$** or **D** - delete to rest of line | **d0** - delete from start of line | **diw** - delete word)
+* **r[character]** - replace with [character] under cursor
+* **p** - paste copied text under cursor
+* **yy** - copy line
+* **u** - undo action
+* **Ctrl-R** - redo action
+
+## Ways to enter Insert Mode
+* **i** - enter insert mode at cursor
+* **Shift-I** - enter insert mode at start
+* **a** - enter insert mode after cursor (useful when at end of line in normal mode since cursor doesn't go past last character in normal mode)
+* **o** - add line below and enter insert mode
+* **O** - add line above and enter insert mode
+* **s** - delete character under cursor and enter insert mode
+* **S** - delete line and enter insert mode
+* **ciw** - delete word and enter insert mode
+
+## Visual Mode
+* **v** - enter visual mode (highlight character by character)
+* **Shift-V** - enter visual-line mode (highlight row by row)
+* **Ctrl-V** - enter visual-block mode (highlight column by column)
+* **d** - delete highlighted
+* **y** - copy highlighted
+
+## Comment out multiple lines
+Typing anything instead of // will add that to the front of all highlighted lines
+* Enter **visual-block mode (Ctrl-V)**
+* Press **down/J** for however many more lines to be commented
+* **Shift-I** into insert mode and type //  (only first line will be commented)
+* Press **Esc**
+
+## Indent multiple lines
+* Enter **visual-block mode**
+* Press **down/J** for however many more lines to be indented
+* Press **>** to indent right and **<** to indent left once (highlight will disappear)
+* Press **.** to continue indenting in that direction
+* **u** to undo
