@@ -6,24 +6,24 @@ Many Companies actually enforce coding styles and we will be following our code 
 # Here are some Pointers to take note of
 ## 1. Use only whitespace(No Tab)
 For vim users , you can add the line in your ~/.vimrc file.
-'''
+```
 set expandtab
 set tabstop=2
 set shiftwidth=2
 set autoindent
 set smartindent
-'''
+```
 ## 2.One blank line after import statements
 
 ## 3.White space should separate Java keywords from parenthesis and braces, and be added on both sides of binary operators. 
 for e.g 
-'''
+```
 for(i=0;i<x;i++){
-'''
+```
 is bad but
-'''
+```
 for (i=0; i<x; i++){
-'''
+```
 is good
 
 ## 4. Use Egyptian brackets.
