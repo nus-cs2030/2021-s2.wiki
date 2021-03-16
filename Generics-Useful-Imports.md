@@ -7,8 +7,8 @@
 - creates a mutable list of type E, common functions are add, get, remove, forEach, etc...
 - can be used with Comparator as well with method -> void sort(Comparator<? super E> c)
 
-## Comparator -> java.util.Comparator
-- override compareTo(method in Comparator), to affect the way items are sorted
+## Comparable -> java.util.Comparable
+- override compareTo(method in Comparable), to affect the way items are sorted
 
 ## Collections -> java.util.Collections
 - used to implement Collections.sort methods to sort
