@@ -3,7 +3,7 @@
 ```
 System.out.println("A"); #printing out "A"
 ```
-##Console input
+## Console input
 ```
 import java.util.Scanner; 
 Scanner sc = new Scanner(System.in); #create a new scanner instance 
@@ -16,7 +16,7 @@ class Apple {
     public final colour;     #attributes/properties
 
     Apple(String word) {     #instance constructor
-        this.colour = word;  #assignment of input as the instance attribute
+        this.colour = word;  #assignment of input 'word' as the instance attribute
     }
 
     public void getColour {  #method/function 
@@ -32,12 +32,12 @@ double j = 3.0; #declaring a new double variable "j" with value of 3.0
 int[] m = new int[4]; #declaring a new integer array "m" with a length of 4 elements;
 ```
 
-#4. Formatting output: use of String.format
+# 4. Formatting output: use of String.format
 ```
 String s = String.format("point (%.3f, %.3f)", this.x, this.y); #output "this.x" and "this.y" as a floating point number with three digits after the decimal point
 ```
 
-#5. Control flow
+# 5. Control flow
 ## if loops
 ```
 if (#condition 1) {
