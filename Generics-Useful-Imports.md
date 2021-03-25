@@ -2,6 +2,7 @@
 
 ## Arrays -> java.util.Arrays 
 - use Arrays.sort to sort the primitive array after importing Arrays
+- use Arrays.asList(arrayName).stream() #convert array to a list before you can create stream. 
 
 ## ArrayList -> java.util.ArrayList
 - creates a mutable list of type E, common functions are add, get, remove, forEach, etc...
