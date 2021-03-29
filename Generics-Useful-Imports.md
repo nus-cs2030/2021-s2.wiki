@@ -24,7 +24,7 @@
 - Try to use map interface when creating hashmaps, to enable flexible switching between maps in a code
 
 ## function -> java.util.function
-- Predicate, Consumer, BiFunction (help to add on!!)
+- Predicate, Consumer, BiFunction
 
 ## PriorityQueue -> java.util.PriorityQueue
 ## Queue -> java.util.Queue
@@ -32,5 +32,7 @@
 - can be used with Comparator as well, to make elements order w.r.t. the comparator passed in
 - Import Queue as well to use poll() or peek()! (useful in project)
 
+## Optionals - java.util.Optional
+- to use the optional class and methods in optionals
 
 Note: Please help to add more useful imports or correct any mistakes :)
