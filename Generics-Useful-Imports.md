@@ -9,7 +9,10 @@
 - can be used with Comparator as well with method -> void sort(Comparator<? super E> c)
 
 ## Comparable -> java.util.Comparable
-- override compareTo(method in Comparable), to affect the way items are sorted
+- override compareTo(method in Comparable), to affect the way items are sorted, for natural ordering
+
+## Comparator -> java.util.Comparator
+- override compare method, to compare two items of any class, allows comparison of two items of generic class
 
 ## Collections -> java.util.Collections
 - used to implement Collections.sort methods to sort
@@ -24,8 +27,10 @@
 - Predicate, Consumer, BiFunction (help to add on!!)
 
 ## PriorityQueue -> java.util.PriorityQueue
+## Queue -> java.util.Queue
 - creates a queue of type E objects where you can use add, remove, or poll(removes and returns highest priority item) methods
 - can be used with Comparator as well, to make elements order w.r.t. the comparator passed in
+- Import Queue as well to use poll() or peek()! (useful in project)
 
 
 Note: Please help to add more useful imports or correct any mistakes :)
