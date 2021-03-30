@@ -103,9 +103,19 @@ Thank you and have a nice day!
 | andThen(Function<? super R,? extends V> after)  | Returns a composed function that first applies this function to its input, and then applies the after function to the result.  |
 | identity()  | Returns a function that always returns its input argument.|
 
-## Consumer
+## Stream
 
 | Method name | Description |
 | ------------- | ------------- |
 | accept(T t)  | Performs this operation on the given argument.|
 | andThen(Consumer<? super T> after)  | Returns a composed Consumer that performs, in sequence, this operation followed by the after operation. |
+| collect​(Collector<? super T,​A,​R> collector)  | Performs a mutable reduction operation on the elements of this stream using a Collector.|
+| filter​(Predicate<? super T> predicate)  | Returns a stream consisting of the elements of this stream that match the given predicate. |
+| flatMap​(Function<? super T,​? extends Stream<? extends R>> mapper)  | Returns a stream consisting of the results of replacing each element of this stream with the contents of a mapped stream produced by applying the provided mapping function to each element.  |
+| iterate​(T seed, Predicate<? super T> hasNext, UnaryOperator<T> next) | Returns a sequential ordered Stream produced by iterative application of the given next function to an initial element, conditioned on satisfying the given hasNext predicate.|
+
+## Supplier
+| Method name | Description |
+| ------------- | ------------- |
+| get()  | Gets a result.|
+
