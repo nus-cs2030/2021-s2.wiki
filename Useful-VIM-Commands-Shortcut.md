@@ -13,7 +13,9 @@
 ## In Normal/Command Mode (Esc)
 * **:w** - write/save file
 * **:q** - quit/exit file
+* **:wq** - write and quit file (save and close)
 * **:wqa** - write/save all files and quit/exit all files
+* **:q!** - force quit file (force close)
 
 ## Movement/Navigation of cursor in normal mode
 ### Basic movement
