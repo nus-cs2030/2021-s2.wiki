@@ -2,7 +2,8 @@
 ### Open multiple files in different tabs:
 * **vim -p** file1.java file2.java ...
 * **vim -p** *.java (Opens all java files in tabs)
-* Use **gt/gT** in vim to move to next/previous tab
+* Use **gt/gT** in vim to move to next/previous tab 
+* Alternatively, **:tabn/:tabq**to move to next/previous table
 * **:tabnew** newfile.java (Open new tab of existing or new file)
 
 ### Open multiple files in different windows:
