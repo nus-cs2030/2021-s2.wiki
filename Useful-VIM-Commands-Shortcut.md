@@ -3,7 +3,7 @@
 * **vim -p** file1.java file2.java ...
 * **vim -p** *.java (Opens all java files in tabs)
 * Use **gt/gT** in vim to move to next/previous tab 
-* Alternatively, **:tabn/:tabq**to move to next/previous table
+* Alternatively, **:tabn/:tabq** to move to next/previous table
 * **:tabnew** newfile.java (Open new tab of existing or new file)
 
 ### Open multiple files in different windows:
@@ -17,6 +17,8 @@
 * **:wq** - write and quit file (save and close)
 * **:wqa** - write/save all files and quit/exit all files
 * **:q!** - force quit file (force close)
+* **:sav newFileName** - save as "newFileName" file , closes original file and opens "newFileName" file
+* **:w newFileName** - save as "newFileName" file while original file remains open
 
 ## Movement/Navigation of cursor in normal mode
 ### Basic movement
