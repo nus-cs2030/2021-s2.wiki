@@ -7,8 +7,8 @@
 * **:tabnew** newfile.java (Open new tab of existing or new file)
 
 ### Open multiple files in different windows:
-* **:split** file.java (Horizontal window split)
-* **:vsplit** file.java (Vertical window split)
+* **:split/:sp** file.java (Horizontal window split)
+* **:vsplit/:vsp** file.java (Vertical window split)
 * **Ctrl-W + arrow keys** to change windows
 
 ## In Normal/Command Mode (Esc)
