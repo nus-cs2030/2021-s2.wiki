@@ -35,4 +35,7 @@
 ## Optionals - java.util.Optional
 - to use the optional class and methods in optionals
 
+## Streams - java.util.stream.Stream or java.util.stream.IntStream
+- 
+
 Note: Please help to add more useful imports or correct any mistakes :)
