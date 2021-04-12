@@ -8,3 +8,4 @@
 * `elinks index.html` (this opens the lab question)
 * `jshell -q your_java_files_in_bottom-up_dependency_order < testX.jsh` to run the test files
 * `javac *.java` compiles all code in current directory
+* `cd` change directory
