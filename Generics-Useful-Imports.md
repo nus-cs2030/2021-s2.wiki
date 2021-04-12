@@ -37,5 +37,6 @@
 
 ## Streams - java.util.stream.Stream or java.util.stream.IntStream
 - IntStream is the primitive specialization of Stream, and includes more specific functions (.average(), .sum())
+- Convention is to start from a newline after every operation called
 
 Note: Please help to add more useful imports or correct any mistakes :)
