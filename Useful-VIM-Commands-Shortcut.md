@@ -12,8 +12,12 @@
 * **:vsplit/:vsp** file.java (Vertical window split)
 * **Ctrl-W + arrow keys** to change windows
 
-### Saving work sessions
-abc
+### Saving work sessions:
+This is useful if an user is working on a project with many session tabs. For  example, let's say you have Cruise.java, BigCruise.java and SmallCruise.java open as multiple tabs in a vim window. If the 3 .java files are saved as a **work session**, you can reopen all 3 files immediately by calling upon the session
+
+#### a
+* **:mksession work-session.vim (this will save all java files in the window under "work-session")
+* ** vim -S
 
 ## In Normal/Command Mode (Esc)
 * **:w** - write/save file
