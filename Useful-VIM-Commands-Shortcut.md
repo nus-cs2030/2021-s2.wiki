@@ -16,13 +16,13 @@
 Work sessions is a useful, time-saving feature that an user can use if he is working on a project with many tabs. For example, let's say a user has Cruise.java, BigCruise.java and SmallCruise.java open as multiple tabs in a vim window. By saving the 3 tabs to a **work session**, the user can reopen all 3 files immediately by calling on the work session
 
 #### Save multiple tabs in a window as a work session
-* **:mksession work-session.vim** (this will save all tabs in the window under "work-session")
+* `:mksession work-session.vim` (this will save all tabs in the window under "work-session")
 
 #### Open a work session
-* **vim -S work-session.vim** (this will open all tabs saved under "work-session")
+* `vim -S work-session.vim` (this will open all tabs saved under "work-session")
 
 #### Update any changes made to a session (for example, adding a new .java file to the session)
-* **:mksessions**
+* `:mksessions`
 
 ## In Normal/Command Mode (Esc)
 * **:w** - write/save file
