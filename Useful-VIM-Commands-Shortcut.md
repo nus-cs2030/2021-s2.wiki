@@ -22,7 +22,7 @@ Work sessions is a useful, time-saving feature that an user can use if he is wor
 * `vim -S work-session.vim` (this will open all tabs saved under "work-session")
 
 #### Update any changes made to a session (for example, adding a new .java file to the session)
-* `:mksessions`
+* `:mks!`
 
 ## In Normal/Command Mode (Esc)
 * **:w** - write/save file
