@@ -12,6 +12,9 @@
 * **:vsplit/:vsp** file.java (Vertical window split)
 * **Ctrl-W + arrow keys** to change windows
 
+### Saving work sessions
+abc
+
 ## In Normal/Command Mode (Esc)
 * **:w** - write/save file
 * **:q** - quit/exit file
