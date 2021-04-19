@@ -55,6 +55,8 @@ To be able to access your lab nodes from home, you can follow this guide [here](
 
 Thank you and have a nice day!
 
+Useful VIM command shortcuts can be found [here](https://github.com/nus-cs2030/2021-s2/wiki/Useful-VIM-Commands-Shortcut)
+
 ## ArrayList
 
 | Method name | Description |
