@@ -57,6 +57,8 @@ Thank you and have a nice day!
 
 Useful VIM command shortcuts can be found [here](https://github.com/nus-cs2030/2021-s2/wiki/Useful-VIM-Commands-Shortcut)
 
+Potential syntax help on extending Project to Level 5 over [here](https://github.com/nus-cs2030/2021-s2/wiki/Extending-Project-to-Level-5)
+
 ## ArrayList
 
 | Method name | Description |
