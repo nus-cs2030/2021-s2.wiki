@@ -26,6 +26,7 @@ Work sessions is a useful, time-saving feature that an user can use if he is wor
 
 ## In Normal/Command Mode (Esc)
 * **:w** - write/save file
+* **:w!** - force write/save file
 * **:q** - quit/exit file
 * **:wq** - write and quit file (save and close)
 * **:wqa** - write/save all files and quit/exit all files
@@ -59,7 +60,7 @@ Any form of deleting also copies the deleted text so be careful when you have a 
 * **u** - undo action
 * **Ctrl-R** - redo action
 
-## Ways to enter Insert Mode
+## Insert Mode
 * **i** - enter insert mode at cursor
 * **Shift-I** - enter insert mode at start
 * **a** - enter insert mode after cursor (useful when at end of line in normal mode since cursor doesn't go past last character in normal mode)
@@ -68,6 +69,7 @@ Any form of deleting also copies the deleted text so be careful when you have a 
 * **s** - delete character under cursor and enter insert mode
 * **S** - delete line and enter insert mode
 * **ciw** - delete word and enter insert mode
+* **Right-click** - paste from clipboard
 
 ## Visual Mode
 * **v** - enter visual mode (highlight character by character)
