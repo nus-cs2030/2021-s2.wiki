@@ -59,6 +59,10 @@ Any form of deleting also copies the deleted text so be careful when you have a 
 * **yy** - copy line
 * **u** - undo action
 * **Ctrl-R** - redo action
+* **:s/[Old_String]/[New_String]** - Replace first instance (in line under cursor) of [Old_String] with [New_String].
+* **:s/[Old_String]/[New_String]/g** - Replace all instances (in line under cursor) of [Old_String] with [New_String].
+* **:%s/[Old_String]/[New_String]** - Replace first instance (in every line of the file) of [Old_String] with [New_String].
+* **:%s/[Old_String]/[New_String]/g** - Replace all instances (in the file) of [Old_String] with [New_String].
 
 ## Insert Mode
 * **i** - enter insert mode at cursor
