@@ -32,5 +32,5 @@ If you have not installed Homebrew before, paste the following into your shell t
 install `wget` using Homebrew:
 
 ```
-$ brew install wget
+brew install wget
 ```
