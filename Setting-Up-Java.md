@@ -16,6 +16,6 @@ sudo apt install openjdk-11-jdk
 Under Mac: Follow these comamnds to set up Java on your machine: 
 ```
 brew tap AdoptOpenJDK/openjdk
-brew cask install adoptopenjdk11
+brew install --cask adoptopenjdk11
 ```
 
